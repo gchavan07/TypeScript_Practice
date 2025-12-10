@@ -9,6 +9,7 @@
  * @return {number[] | undefined} - The shortest path to each node, undefined if there is negative weight cycle
  * @see https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm
  */
+
 export const bellmanFord = (
   graph: [number, number][][],
   start: number
